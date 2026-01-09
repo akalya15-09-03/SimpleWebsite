@@ -1,0 +1,96 @@
+body {
+    margin: 10px;
+    font-family: 'Arial', sans-serif;
+    background-color: #833d3d; 
+    color: #333;
+}
+
+
+.box {
+    background-color: #ffcccb;
+    text-align: center;
+    padding: 20px;
+}
+
+.title {
+    padding: 15px;
+    color: #660000;
+    font-family: 'Georgia', serif;
+    font-style: italic;
+}
+
+
+.container {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: space-around;
+    padding: 20px;
+}
+
+
+.card {
+    background-color: white;
+    padding: 15px;
+    width: 250px;
+    text-align: center;
+    border-radius: 8px;
+    margin: 10px;
+    color: #333;
+    font-family: 'Verdana', sans-serif;
+}
+.price {
+    font-weight: bold;
+    color: green;
+}
+
+
+.about, .special-offers, .reviews, .contact {
+    background-color: #fff5f5;
+    margin: 20px auto;
+    padding: 20px;
+    width: 80%;
+    border-radius: 10px;
+    text-align: center;
+    color: #333;
+    font-family: 'Arial', sans-serif;
+}
+
+.special-offers ul {
+    list-style-type: disc;
+    padding-left: 20px;
+    text-align: left;
+}
+
+
+.contact input, .contact textarea {
+    width: 80%;
+    padding: 8px;
+    margin: 5px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.contact input[type="submit"] {
+    background-color: #ff6666;
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 10px 20px;
+    font-weight: bold;
+}
+
+.contact input[type="submit"]:hover {
+    background-color: #ff4d4d;
+}
+.one {
+    padding: 20px;
+    text-align: center;
+    background-color: #eee;
+    font-family: 'Arial', sans-serif;
+    color: #333;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
